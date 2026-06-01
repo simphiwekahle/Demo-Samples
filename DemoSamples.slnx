@@ -1,2 +1,5 @@
 <Solution>
+  <Folder Name="/maui/">
+    <Project Path="maui/Mobile/Mobile.csproj" />
+  </Folder>
 </Solution>
